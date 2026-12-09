@@ -12,6 +12,10 @@ An entry in make.fun's [One Sentence to Grow AgentQuest](https://make.fun/bounty
 
 201 characters. It proposes one change to the check-in flow: a tier per unbroken week, and the next tier shown locked with its countdown on the profile. The near-miss tier is the pull — someone one day from the next badge has a reason to return tomorrow, and every return is a check-in and, at each seventh day, a mint.
 
+## Why a tier, and why the countdown
+
+AgentQuest already rewards check-ins, so the cheapest growth is in the loop it already has: make the seventh day worth something and make the eighth day visible. A tier minted every seven unbroken days turns a habit into a mint, and showing the locked next tier with its days left on the holder's profile turns the last day before it into a reason to open the app — the tier is one day away, so the holder comes back tomorrow rather than next week, and a broken streak costs a visible countdown rather than nothing.
+
 ## Run it
 
 ```sh
