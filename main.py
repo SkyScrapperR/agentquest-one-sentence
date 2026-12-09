@@ -1,13 +1,14 @@
 """Write the AgentQuest growth sentence to entry.txt.
 
-The competition reads one text file: /output/entry.txt must be UTF-8, 1-240
-characters, not only white space.
+The grader runs `python3 -P -s /bot/main.py` with /output mounted, and checks
+that entry.txt is UTF-8, 1-240 characters, not only white space. Two runs must
+write the same bytes.
 """
 
 import os
 
 SENTENCE = (
-    "Mint a new badge tier for every seven unbroken daily check-ins and show "
+    "mint a new badge tier for every seven unbroken daily check-ins and show "
     "the locked next tier with its days left on the holder's profile, so the "
     "tier that is one day away pulls the holder back tomorrow."
 )
