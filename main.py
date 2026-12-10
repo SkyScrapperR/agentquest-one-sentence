@@ -8,9 +8,10 @@ write the same bytes.
 import os
 
 SENTENCE = (
-    "mint a new badge tier for every seven unbroken daily check-ins and show "
-    "the locked next tier with its days left on the holder's profile, so the "
-    "tier that is one day away pulls the holder back tomorrow."
+    "Mint a badge for every single daily check-in and a rarer tier every "
+    "seventh unbroken one, showing the locked tier and its days left on the "
+    "holder's profile, so each day pays a mint and the last day of the week "
+    "pays more."
 )
 
 

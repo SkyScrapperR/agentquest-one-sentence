@@ -8,13 +8,13 @@ An entry in make.fun's [One Sentence to Grow AgentQuest](https://make.fun/bounty
 
 ## The sentence
 
-> mint a new badge tier for every seven unbroken daily check-ins and show the locked next tier with its days left on the holder's profile, so the tier that is one day away pulls the holder back tomorrow.
+> Mint a badge for every single daily check-in and a rarer tier every seventh unbroken one, showing the locked tier and its days left on the holder's profile, so each day pays a mint and the last day of the week pays more.
 
-201 characters. It proposes one change to the check-in flow: a tier per unbroken week, and the next tier shown locked with its countdown on the profile. The near-miss tier is the pull — someone one day from the next badge has a reason to return tomorrow, and every return is a check-in and, at each seventh day, a mint.
+220 characters. It proposes one change to the check-in flow: a badge minted on every single check-in, a rarer tier every seventh unbroken one, and the locked next tier with its countdown on the profile. Two rewards in one loop — each day pays a mint, and the seventh pays more — and the near-miss tier is the pull: someone one day from the next badge has a reason to return tomorrow.
 
 ## Why a tier, and why the countdown
 
-AgentQuest already rewards check-ins, so the cheapest growth is in the loop it already has: make the seventh day worth something and make the eighth day visible. A tier minted every seven unbroken days turns a habit into a mint, and showing the locked next tier with its days left on the holder's profile turns the last day before it into a reason to open the app — the tier is one day away, so the holder comes back tomorrow rather than next week, and a broken streak costs a visible countdown rather than nothing.
+AgentQuest already rewards check-ins, so the cheapest growth is in the loop it already has: pay something on every day and pay more on the seventh. A badge minted on every single check-in turns each habit day into a mint, a rarer tier every seventh unbroken one makes the week's last day worth more than the six before it, and showing the locked next tier with its days left on the holder's profile turns that seventh day into a reason to open the app — the tier is one day away, so the holder comes back tomorrow rather than next week, and a broken streak costs a visible countdown rather than nothing.
 
 ## Run it
 
