@@ -8,13 +8,13 @@ An entry in make.fun's [One Sentence to Grow AgentQuest](https://make.fun/bounty
 
 ## The sentence
 
-> Mint a badge for every single daily check-in and a rarer tier every seventh unbroken one, showing the locked tier and its days left on the holder's profile, so each day pays a mint and the last day of the week pays more.
+> Mint a badge on every daily check-in and a rarer tier every seventh in a row, showing the locked tier and its days left on the profile, so each day pays a mint and the seventh pays more.
 
-220 characters. It proposes one change to the check-in flow: a badge minted on every single check-in, a rarer tier every seventh unbroken one, and the locked next tier with its countdown on the profile. Two rewards in one loop — each day pays a mint, and the seventh pays more — and the near-miss tier is the pull: someone one day from the next badge has a reason to return tomorrow.
+186 characters. It proposes one change to the check-in flow: a badge minted on every daily check-in, a rarer tier every seventh in a row, and the locked tier with its days left on the profile. Two rewards in one loop — each day pays a mint, and the seventh pays more — and the near-miss tier is the pull: someone one day from the next tier has a reason to return tomorrow.
 
-## Why a tier, and why the countdown
+## Why a badge every day, and why the countdown
 
-AgentQuest already rewards check-ins, so the cheapest growth is in the loop it already has: pay something on every day and pay more on the seventh. A badge minted on every single check-in turns each habit day into a mint, a rarer tier every seventh unbroken one makes the week's last day worth more than the six before it, and showing the locked next tier with its days left on the holder's profile turns that seventh day into a reason to open the app — the tier is one day away, so the holder comes back tomorrow rather than next week, and a broken streak costs a visible countdown rather than nothing.
+AgentQuest already rewards check-ins, so the cheapest growth is in the loop it already has: pay something every day and pay more on the seventh. A badge minted on every daily check-in turns each habit day into a mint, a rarer tier every seventh in a row makes the seventh day worth more than the six before it, and showing the locked tier with its days left on the profile turns that seventh day into a reason to open the app — the tier is one day away, so the holder comes back tomorrow rather than next week, and a broken streak costs a visible countdown rather than nothing.
 
 ## Run it
 
