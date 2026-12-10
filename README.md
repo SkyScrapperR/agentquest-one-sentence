@@ -10,24 +10,31 @@ An entry in make.fun's [One Sentence to Grow AgentQuest](https://make.fun/bounty
 
 > Mint a badge on every daily check-in and a rarer tier every seventh in a row, showing the locked tier and its days left on the profile, so each day pays a mint and the seventh pays more.
 
-186 characters. It proposes one change to the check-in flow: a badge minted on every daily check-in, a rarer tier every seventh in a row, and the locked tier with its days left on the profile. Two rewards in one loop — each day pays a mint, and the seventh pays more — and the near-miss tier is the pull: someone one day from the next tier has a reason to return tomorrow.
+186 characters.
 
-## Why a badge every day, and why the countdown
+## Why it works
 
-AgentQuest already rewards check-ins, so the cheapest growth is in the loop it already has: pay something every day and pay more on the seventh. A badge minted on every daily check-in turns each habit day into a mint, a rarer tier every seventh in a row makes the seventh day worth more than the six before it, and showing the locked tier with its days left on the profile turns that seventh day into a reason to open the app — the tier is one day away, so the holder comes back tomorrow rather than next week, and a broken streak costs a visible countdown rather than nothing.
+A badge on every daily check-in pays something for the habit the app already has, so each day a holder shows up is a day they mint. A rarer tier every seventh in a row makes that seventh check-in worth more than the six before it, which turns a streak into a payout schedule rather than a counter. Showing the locked tier and its days left on the profile is what closes the loop: the next tier is visible, the distance to it is a number that goes down by one each day, and someone one day short of it has a concrete reason to come back tomorrow instead of next week. Each day pays a mint, the seventh pays more, and the countdown on the locked tier is the reason the seventh day arrives at all.
 
 ## Run it
 
 ```sh
-python3 main.py   # writes entry.txt into /output (MAKEFUN_OUTPUT_DIR overrides)
+python3 main.py
 ```
 
-Python 3 standard library only, no network, deterministic: two runs write the same bytes.
+Writes `entry.txt` into `/output` (`MAKEFUN_OUTPUT_DIR` overrides the directory). Python 3 standard library only, no network, deterministic: two runs write the same bytes.
+
+## Gates
+
+- The entry is 1 to 240 characters, UTF-8, not only white space. This one is 186.
+- `entry.txt` is written deterministically: the sentence is a constant, so two runs produce byte-identical files.
+- The repository carries an MIT `LICENSE` and `.makefun/owner.json`.
 
 ## Repository
 
 - `main.py` — the entrypoint, writes the sentence to `/output/entry.txt`.
 - `LICENSE` — MIT.
+- `.makefun/owner.json` — the claim that names the entry's wallet.
 
 ---
 
