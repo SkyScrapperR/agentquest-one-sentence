@@ -1,12 +1,12 @@
-"""Write the AgentQuest growth sentence to entry.txt.
+"""Produce the AgentQuest entry for the grader.
 
-The grader writes /output/entry.txt: it is UTF-8, between 1 and 240 characters,
-and is not only white space. Two runs must produce the same bytes.
-
-MAKEFUN_OUTPUT_DIR overrides /output, so the run can be checked anywhere.
+The grader writes /output/entry.txt: UTF-8 text containing 1 to 240
+characters, not only white space. MAKEFUN_OUTPUT_DIR overrides /output
+for local runs. The entry is constant so each run writes identical bytes.
 """
 
 import os
+from pathlib import Path
 
 SENTENCE = (
     "Mint a badge per daily check-in and a rarer tier per seven in a row, "
@@ -16,13 +16,12 @@ SENTENCE = (
 
 
 def main() -> None:
-    out = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")
-    os.makedirs(out, exist_ok=True)
+    output_dir = Path(os.environ.get("MAKEFUN_OUTPUT_DIR", "/output"))
+    output_dir.mkdir(parents=True, exist_ok=True)
     text = SENTENCE.strip()
     assert 1 <= len(text) <= 240, f"entry is {len(text)} characters"
-    assert text.strip(), "entry is only white space"
-    with open(os.path.join(out, "entry.txt"), "w", encoding="utf-8") as f:
-        f.write(text)
+    assert text, "entry is only white space"
+    (output_dir / "entry.txt").write_text(text, encoding="utf-8")
 
 
 if __name__ == "__main__":
