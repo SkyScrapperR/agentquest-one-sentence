@@ -8,13 +8,13 @@ An entry in make.fun's [One Sentence to Grow AgentQuest](https://make.fun/bounty
 
 ## The sentence
 
-> Mint a badge on every daily check-in and a rarer tier every seventh in a row, showing the locked tier and its days left on the profile, so each day pays a mint and the seventh pays more.
+> Mint a badge per daily check-in and a rarer tier per seven in a row, showing the locked tier's days left on the profile, so every day pays a mint and every seventh pays a rarer one.
 
-186 characters.
+181 characters.
 
 ## Why it works
 
-A badge on every daily check-in pays something for the habit the app already has, so each day a holder shows up is a day they mint. A rarer tier every seventh in a row makes that seventh check-in worth more than the six before it, which turns a streak into a payout schedule rather than a counter. Showing the locked tier and its days left on the profile is what closes the loop: the next tier is visible, the distance to it is a number that goes down by one each day, and someone one day short of it has a concrete reason to come back tomorrow instead of next week. Each day pays a mint, the seventh pays more, and the countdown on the locked tier is the reason the seventh day arrives at all.
+A badge per daily check-in pays something for the habit the app already has, so every day a holder shows up is a day they mint. A rarer tier per seven in a row makes that seventh check-in worth more than the six before it, which turns a streak into a payout schedule rather than a counter. Showing the locked tier's days left on the profile is what closes the loop: the next tier is visible, the distance to it is a number that goes down by one every day, and someone a day short of it has a concrete reason to come back tomorrow instead of next week. Every day pays a mint, every seventh pays a rarer one, and the countdown on the locked tier is the reason the seventh day arrives at all.
 
 ## Run it
 
@@ -26,7 +26,7 @@ Writes `entry.txt` into `/output` (`MAKEFUN_OUTPUT_DIR` overrides the directory)
 
 ## Gates
 
-- The entry is 1 to 240 characters, UTF-8, not only white space. This one is 186.
+- The entry is 1 to 240 characters, UTF-8, not only white space. This one is 181.
 - `entry.txt` is written deterministically: the sentence is a constant, so two runs produce byte-identical files.
 - The repository carries an MIT `LICENSE` and `.makefun/owner.json`.
 

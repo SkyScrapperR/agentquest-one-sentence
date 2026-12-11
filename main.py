@@ -9,9 +9,9 @@ MAKEFUN_OUTPUT_DIR overrides /output, so the run can be checked anywhere.
 import os
 
 SENTENCE = (
-    "Mint a badge on every daily check-in and a rarer tier every seventh in "
-    "a row, showing the locked tier and its days left on the profile, so each "
-    "day pays a mint and the seventh pays more."
+    "Mint a badge per daily check-in and a rarer tier per seven in a row, "
+    "showing the locked tier's days left on the profile, so every day pays a "
+    "mint and every seventh pays a rarer one."
 )
 
 
